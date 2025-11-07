@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook - Log In or Sign Up</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Tailwind Configuration for Facebook-like colors and font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'fb-blue': '#1877f2',
+                        'fb-green': '#42b72a',
+                        'fb-gray': '#f0f2f5',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Ensures the background covers the entire viewport */
+        body {
+            background-color: #f0f2f5;
+        }
+    </style>
+</head>
+<body class="font-sans bg-fb-gray min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+    <!-- Main Container -->
+    <div class="max-w-7xl w-full mx-auto">
+        <!-- Responsive Layout: Stacks vertically on mobile, two columns on desktop -->
+        <div class="flex flex-col lg:flex-row items-center justify-center lg:space-x-10">
+
+            <!-- Left Section: Marketing/Text -->
+            <div class="lg:w-1/2 max-w-lg mb-12 lg:mb-0 lg:pr-10">
+                <h1 class="text-fb-blue text-5xl font-bold mb-4">facebook</h1>
+                <h2 class="text-3xl font-medium leading-9">
+                    Connect with friends and the world around you on Facebook.
+                </h2>
+            </div>
+
+            <!-- Right Section: Login Form Card -->
+            <div class="w-full max-w-md bg-white p-6 md:p-8 rounded-xl shadow-lg">
+                <form class="space-y-4">
+                    <!-- Email/Phone Input -->
+                    <div>
+                        <input
+                            type="text"
+                            placeholder="Email address or phone number"
+                            class="w-full p-4 border border-gray-300 rounded-lg text-lg focus:outline-none focus:border-fb-blue transition duration-150"
+                            required
+                        >
+                    </div>
+
+                    <!-- Password Input -->
+                    <div>
+                        <input
+                            type="password"
+                            placeholder="Password"
+                            class="w-full p-4 border border-gray-300 rounded-lg text-lg focus:outline-none focus:border-fb-blue transition duration-150"
+                            required
+                        >
+                    </div>
+
+                    <!-- Login Button -->
+                    <div>
+                        <button
+                            type="submit"
+                            class="w-full bg-fb-blue text-white font-bold py-3 rounded-lg text-xl hover:bg-blue-700 transition duration-150 shadow-md"
+                        >
+                            Log In
+                        </button>
+                    </div>
+
+                    <!-- Forgot Password Link -->
+                    <div class="text-center">
+                        <a href="#" class="text-fb-blue text-sm hover:underline">Forgot password?</a>
+                    </div>
+
+                    <!-- Separator -->
+                    <div class="relative flex items-center py-2">
+                        <div class="flex-grow border-t border-gray-300"></div>
+                    </div>
+
+                    <!-- Create New Account Button -->
+                    <div class="text-center pt-4">
+                        <button
+                            type="button"
+                            class="bg-fb-green text-white font-bold px-4 py-3 rounded-lg text-lg hover:bg-green-600 transition duration-150 shadow-md"
+                        >
+                            Create new account
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Footer / Page Bottom Link -->
+        <div class="text-center mt-16 text-sm text-gray-700">
+            <a href="#" class="font-bold hover:underline">Create a Page</a> for a celebrity, band or business.
+        </div>
+    </div>
+</body>
+</html>
